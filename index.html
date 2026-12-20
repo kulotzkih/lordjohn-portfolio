@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172033">
 <meta name="description" content="Portfolio of Lord John D. Sualibio, Virtual Assistant specializing in e-commerce product listing, online account setup, and community moderation.">
 <title>Lord John D. Sualibio | Virtual Assistant Portfolio</title>
 <style>
@@ -11,7 +12,8 @@
 a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
 header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
 .nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}nav{display:flex;gap:24px;font-size:.92rem;color:#475569}nav a:hover{color:var(--accent)}
-.hero{padding:94px 0 82px;background:radial-gradient(circle at 85% 15%,#dbeafe 0,transparent 32%),linear-gradient(135deg,#fff 0%,#f2f5ff 100%)}
+.hero{padding:78px 0 72px;background:radial-gradient(circle at 85% 15%,#dbeafe 0,transparent 32%),linear-gradient(135deg,#fff 0%,#f2f5ff 100%)}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr);align-items:center;gap:54px}.hero-copy{min-width:0}.hero-photo-wrap{justify-self:center;position:relative;width:min(100%,340px);aspect-ratio:4/5;border-radius:28px;padding:8px;background:linear-gradient(145deg,#6366f1,#0f2b63);box-shadow:0 24px 60px rgba(30,50,100,.20)}.hero-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 24%;border-radius:21px;background:#e8eefb}.photo-caption{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);white-space:nowrap;padding:8px 14px;border-radius:99px;background:rgba(17,29,55,.86);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.04em;box-shadow:0 4px 16px rgba(0,0,0,.18)}
 .eyebrow{display:inline-block;padding:6px 12px;border-radius:99px;background:#e9eafe;color:#4338ca;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.06;letter-spacing:-.055em;margin:20px 0 16px;max-width:800px}
 h1 em{font-style:normal;color:var(--accent)}.lead{font-size:1.15rem;color:#526078;max-width:690px;margin:0 0 28px}
@@ -24,19 +26,22 @@ section{padding:76px 0}.section-label{font-size:.78rem;text-transform:uppercase;
 .education{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}.edu{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.edu strong{display:block}.edu span{color:var(--muted);font-size:.9rem}
 .contact{background:#151d35;color:white;padding:70px 0}.contact .section-label{color:#a5b4fc}.contact p{color:#cbd5e1;max-width:620px}.contact-grid{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}.contact-item{background:#202b49;border:1px solid #34415f;padding:13px 16px;border-radius:10px}.contact-item small{display:block;color:#aab7d0;font-size:.75rem}.contact-item strong{font-size:.95rem}
 footer{padding:22px 0;text-align:center;color:#94a3b8;font-size:.85rem;background:#11182c}
-@media(max-width:760px){nav{gap:12px;font-size:.8rem}.grid{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}.hero{padding:70px 0}.education{grid-template-columns:1fr}}
+@media(max-width:760px){nav{gap:12px;font-size:.8rem}.grid{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}.hero{padding:58px 0}.hero-layout{grid-template-columns:1fr;gap:34px}.hero-photo-wrap{width:min(72vw,290px);grid-row:1}.hero-copy{text-align:center}.hero-copy .lead{margin-left:auto;margin-right:auto}.hero-copy .actions,.hero-copy .quick{justify-content:center}.education{grid-template-columns:1fr}}
 @media(max-width:520px){.wrap{width:min(100% - 30px,1080px)}nav a:nth-child(2),nav a:nth-child(3){display:none}.grid{grid-template-columns:1fr}section{padding:58px 0}.quick{gap:12px;flex-direction:column}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#home">LORD JOHN<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#services">What I Do</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
 <main>
-<section class="hero" id="home"><div class="wrap">
+<section class="hero" id="home"><div class="wrap hero-layout">
+<div class="hero-copy">
 <span class="eyebrow">Virtual Assistant · E-commerce Support</span>
 <h1>Reliable remote support for your <em>everyday operations.</em></h1>
 <p class="lead">I'm Lord John D. Sualibio, a detail-oriented Virtual Assistant with experience in product listing, TikTok Shop support, online account setup, and Discord community moderation.</p>
 <div class="actions"><a class="btn" href="mailto:slordjohn@gmail.com?subject=Virtual%20Assistant%20Opportunity">Contact Me</a><a class="btn secondary" href="#experience">View My Experience</a></div>
 <div class="quick"><span>📍 Caloocan City, Philippines</span><span>✉️ slordjohn@gmail.com</span><span>☎️ +63 930 445 1164</span></div>
+</div>
+<div class="hero-photo-wrap"><img class="hero-photo" src="profile.png" alt="Professional portrait of Lord John D. Sualibio"><span class="photo-caption">LORD JOHN D. SUALIBIO</span></div>
 </div></section>
 <section id="about"><div class="wrap"><div class="section-label">A little about me</div><h2>Organized, adaptable, and ready to help.</h2><p class="intro">I support online businesses with practical day-to-day tasks, from organizing product information and setting up online profiles to helping maintain positive, orderly community spaces. My customer service background has also helped me build communication, teamwork, and multitasking skills in fast-paced environments. I value clear instructions, attention to detail, and dependable support.</p></div></section>
 <section id="services" style="background:#eef2f9"><div class="wrap"><div class="section-label">How I can help</div><h2>Services & capabilities</h2><p class="intro">Support based on my hands-on experience and listed skills.</p>
